@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
 <title>Techno Rill — блог о технологии и гаджетах!</title>
-<link rel="icon" href="logo1.png" type="image/png"/>
+<link rel="icon" href="christmas logo.png" type="image/png"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 
 <style>
@@ -405,9 +405,50 @@ footer{
   .content{width:min(1200px,90vw)}
   .news-gallery img{height:230px}
 }
+
+/* Новогодние снежинки */
+
+.snowflake {
+    position: fixed;
+    top: -30px;
+    color: white;
+    font-size: 16px;
+    opacity: 0.7;
+    pointer-events: none;
+    z-index: 100;
+    animation: snow 25s linear infinite;
+}
+
+@keyframes snow {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .snowflake {
+        display: none;
+    }
+}
+  
 </style>
 </head>
 <body>
+
+<div class="snowflake" style="left:5%; animation-delay:-2s">❄</div>
+<div class="snowflake" style="left:15%; animation-delay:-12s">❄</div>
+<div class="snowflake" style="left:25%; animation-delay:-5s">❄</div>
+<div class="snowflake" style="left:35%; animation-delay:-18s">❄</div>
+<div class="snowflake" style="left:45%; animation-delay:-8s">❄</div>
+<div class="snowflake" style="left:55%; animation-delay:-22s">❄</div>
+<div class="snowflake" style="left:65%; animation-delay:-4s">❄</div>
+<div class="snowflake" style="left:75%; animation-delay:-15s">❄</div>
+<div class="snowflake" style="left:85%; animation-delay:-9s">❄</div>
+<div class="snowflake" style="left:95%; animation-delay:-19s">❄</div>
+  
 <header>
   <img src="logo1.png" alt="TechnoRill Logo"/>
   <h1>Techno Rill</h1>
